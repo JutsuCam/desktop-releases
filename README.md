@@ -1,17 +1,12 @@
 # JutsuCam
 
-Official desktop downloads and release notes for JutsuCam.
+Live camera effects for video calls on Apple silicon Macs running macOS 13 or later.
 
-## Downloads
+**[Download JutsuCam for macOS](https://github.com/JutsuCam/desktop-releases/releases/latest/download/JutsuCam-macOS-arm64.zip)** · [Release notes](https://github.com/JutsuCam/desktop-releases/releases/latest)
 
-When a version is available, open [Releases](https://github.com/JutsuCam/desktop-releases/releases) and choose the installer for your platform under **Assets**. The automatic source archives contain only the files in this distribution repository.
+- [Installation guide](INSTALLATION.md) — Install the app, set up your camera and connect to OBS.
+- [SHA-256 checksums](CHECKSUMS.md) — Check your ZIP before opening it.
 
-## Verify a macOS download
+If you download from [Releases](https://github.com/JutsuCam/desktop-releases/releases), choose `JutsuCam-macOS-arm64.zip` under **Assets**. The **Source code** archives contain only the files in this repository.
 
-Save the ZIP and its matching .sha256 file in the same folder. In Terminal, open that folder and run
-
-```sh
-shasum -a 256 -c JutsuCam-macOS-arm64.zip.sha256
-```
-
-If verification fails, discard the download.
+[Website](https://jutsucam.app/) · [Support](mailto:support@jutsucam.app)
