@@ -6,6 +6,12 @@ Each release uses the same filename, `JutsuCam-macOS-arm64.zip`. Match the **ver
 
 ## Mac ZIP checksums
 
+### [v0.22.5](https://github.com/JutsuCam/desktop-releases/releases/tag/v0.22.5)
+
+```text
+8642996671e6ee086d68fb7c33ff85e90b6ee5bbba7c74969e0363dfd200a49b
+```
+
 ### [v0.22.4](https://github.com/JutsuCam/desktop-releases/releases/tag/v0.22.4)
 
 ```text
